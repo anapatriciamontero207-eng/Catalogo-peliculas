@@ -1,5 +1,5 @@
 body {
-  background: #0d1117;
+  background-color: #0d1117;
   color: #e6edf3;
   font-family: Arial, sans-serif;
 }
@@ -9,22 +9,25 @@ h1 {
 }
 
 .card {
-  background: #161b22;
+  background-color: #161b22;
   border: none;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-  transition: transform 0.2s;
+  border-radius: 10px;
+  transition: transform 0.3s;
 }
 
 .card:hover {
-  transform: scale(1.03);
+  transform: scale(1.05);
 }
 
 .card-title {
-  color: #58a6ff;
+  color: #f0f6fc;
 }
 
 .card-text {
-  font-size: 0.9rem;
-  color: #c9d1d9;
+  color: #8b949e;
+}
+
+.rating {
+  color: #ffd700;
+  font-weight: bold;
 }
